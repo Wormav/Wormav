@@ -1,22 +1,22 @@
 {
   "username": "Wormav",
-  "generated_at": "2026-11-30T19:13:41Z",
+  "generated_at": "2026-12-02T02:30:21Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 2455,
-  "active_days": 366,
+  "total_contributions": 2465,
+  "active_days": 367,
   "avg_per_active_day": 6.7,
   "current_streak": {
-    "length": 366,
+    "length": 367,
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "longest_streak": {
-    "length": 366,
+    "length": 367,
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "best_day": {
     "date": "2025-11-30",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 361
+      "total": 362
+    },
+    {
+      "month": "2026-12",
+      "total": 9
     }
   ],
   "days": [
@@ -1539,7 +1543,15 @@
     },
     {
       "date": "2026-11-30",
-      "count": 11
+      "count": 12
+    },
+    {
+      "date": "2026-12-01",
+      "count": 9
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ]
 }
